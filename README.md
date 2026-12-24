@@ -1,1 +1,262 @@
-# frozen-food
+
+# FROZENFOOD — APLIKASI PEMESANAN PRODUK FROZEN FOOD
+
+## IDENTITAS MAHASISWA
+
+- **Nama:** Arul Jeconiah Jaya Pratama
+- **NIM:** 2305101002
+- **Kelas:** 7B
+- **Program Studi:** Teknik Informatika
+- **Mata Kuliah:** Pemrograman Mobile
+- **Tahun Akademik:** 2026/2027
+
+---
+
+## DESKRIPSI PROYEK
+
+FrozenFood merupakan aplikasi mobile berbasis Android yang dikembangkan untuk membantu pengguna melihat informasi produk frozen food dengan lebih mudah. Aplikasi ini menyediakan beberapa pilihan produk seperti nugget ayam, sosis sapi, kentang goreng, dan dimsum ayam.
+
+Pengguna dapat melihat daftar produk, mencari produk, melihat kategori, membuka detail produk, menentukan jumlah pembelian, serta menambahkan produk ke dalam keranjang. Aplikasi dikembangkan menggunakan Android Studio dengan bahasa pemrograman Java dan XML.
+
+## LATAR BELAKANG DAN PERMASALAHAN
+
+Produk frozen food menjadi salah satu pilihan makanan yang praktis dan mudah disimpan. Namun, pengguna terkadang masih kesulitan mendapatkan informasi produk secara teratur, terutama mengenai harga, stok, dan deskripsi produk.
+
+Pencatatan produk yang masih dilakukan secara manual juga dapat membuat proses pemilihan dan pencatatan pembelian menjadi kurang praktis.
+
+Berdasarkan permasalahan tersebut, dikembangkan aplikasi FrozenFood sebagai media untuk menampilkan informasi produk dan membantu pengguna dalam memilih serta memasukkan produk ke keranjang belanja melalui perangkat Android.
+
+## TUJUAN PENGEMBANGAN
+
+Tujuan dari pengembangan aplikasi FrozenFood adalah:
+
+- Membuat aplikasi mobile untuk menampilkan katalog produk frozen food.
+- Memudahkan pengguna mencari dan melihat informasi produk.
+- Menampilkan detail produk berupa nama, harga, deskripsi, dan stok.
+- Memudahkan pengguna menentukan jumlah produk yang ingin dibeli.
+- Menyediakan fitur keranjang untuk menampung produk pilihan pengguna.
+
+## FITUR APLIKASI
+
+Beberapa fitur yang terdapat pada aplikasi FrozenFood antara lain:
+
+**Halaman Utama**
+
+Menampilkan daftar produk frozen food yang tersedia beserta informasi singkat mengenai produk.
+
+**Pencarian Produk**
+
+Memudahkan pengguna mencari produk berdasarkan nama produk.
+
+**Kategori Produk**
+
+Menampilkan produk berdasarkan kategori yang tersedia.
+
+**Detail Produk**
+
+Menampilkan informasi produk secara lebih lengkap, seperti nama, harga, gambar, deskripsi, dan stok.
+
+**Keranjang Belanja**
+
+Menampilkan produk yang telah ditambahkan pengguna ke keranjang serta jumlah produk yang dipilih.
+
+**Halaman Profil**
+
+Menampilkan halaman profil pengguna dan beberapa pilihan menu yang tersedia pada aplikasi.
+
+## TEKNOLOGI YANG DIGUNAKAN
+
+**Mobile Development**
+
+- Android Studio
+- Java
+- XML
+- Android SDK
+
+**Database**
+
+- SQLite sebagai penyimpanan data lokal.
+
+**Tools Pendukung**
+
+- Gradle sebagai sistem build.
+- Git dan GitHub untuk pengelolaan source code.
+
+**Backend**
+
+Aplikasi FrozenFood dikembangkan tanpa menggunakan backend atau REST API eksternal. Pengelolaan data dilakukan secara lokal pada perangkat Android.
+
+## ARSITEKTUR APLIKASI
+
+Aplikasi FrozenFood menggunakan pendekatan pengembangan Android berbasis Java dan XML.
+
+Arsitektur aplikasi terdiri dari beberapa bagian:
+
+- **Presentation Layer:** Menampilkan antarmuka aplikasi menggunakan XML.
+- **Activity Layer:** Mengatur proses dan interaksi pengguna menggunakan Java.
+- **Data Layer:** Mengelola penyimpanan serta pengambilan data produk dan keranjang menggunakan penyimpanan lokal.
+
+Dengan pendekatan tersebut, aplikasi dapat berjalan pada perangkat Android tanpa memerlukan server eksternal.
+
+## STRUKTUR REPOSITORY
+
+Repository GitHub FrozenFood memiliki folder utama `database` dan `mobile/FrozenFood`, serta file `README.md`.
+
+Struktur repository secara umum:
+
+```text
+frozen-food/
+├── database/
+├── mobile/
+│   └── FrozenFood/
+│       ├── app/
+│       │   └── src/
+│       │       └── main/
+│       │           ├── java/
+│       │           │   └── com/example/frozenfood/
+│       │           └── res/
+│       └── build.gradle.kts
+├── screenshots/
+└── README.md
+```
+
+Folder `screenshots` digunakan untuk menyimpan gambar hasil implementasi aplikasi. Struktur di dalam folder project Android mengikuti susunan file yang ada pada Android Studio.
+
+## PERSYARATAN MENJALANKAN APLIKASI
+
+Sebelum menjalankan aplikasi, pastikan perangkat komputer sudah memiliki:
+
+- Android Studio.
+- JDK 17.
+- Android SDK sesuai konfigurasi proyek.
+- Gradle sesuai konfigurasi proyek.
+- Emulator Android atau perangkat Android fisik.
+- Git untuk melakukan clone repository.
+
+## CARA MENJALANKAN APLIKASI
+
+Ikuti langkah-langkah berikut untuk menjalankan aplikasi FrozenFood di perangkat lokal.
+
+**Clone Repository**
+
+```bash
+git clone https://github.com/Aruljjp23/frozen-food.git
+```
+
+**Membuka Project**
+
+1. Buka Android Studio.
+2. Pilih menu Open.
+3. Pilih folder project FrozenFood yang berada di dalam folder `mobile/FrozenFood`.
+4. Tunggu proses Gradle Sync sampai selesai.
+
+**Menjalankan Aplikasi**
+
+1. Hubungkan perangkat Android atau jalankan emulator.
+2. Pilih perangkat yang akan digunakan.
+3. Klik tombol Run pada Android Studio.
+4. Tunggu proses instalasi hingga selesai.
+5. Aplikasi FrozenFood akan terbuka pada perangkat.
+
+## MENJALANKAN PENGUJIAN APLIKASI
+
+Pengujian dilakukan untuk memastikan fitur utama aplikasi dapat berjalan sesuai dengan fungsinya.
+
+Beberapa pengujian yang dapat dilakukan:
+
+| No. | Pengujian | Hasil yang Diharapkan |
+|---|---|---|
+| 1 | Membuka halaman utama | Daftar produk berhasil ditampilkan. |
+| 2 | Mencari produk | Produk yang sesuai dengan pencarian ditampilkan. |
+| 3 | Membuka detail produk | Informasi produk ditampilkan dengan benar. |
+| 4 | Menambahkan produk ke keranjang | Produk berhasil masuk ke keranjang. |
+| 5 | Mengubah jumlah produk | Jumlah produk dapat bertambah atau berkurang. |
+
+## KONFIGURASI DATABASE
+
+Aplikasi FrozenFood menggunakan penyimpanan lokal SQLite untuk mengelola data yang diperlukan oleh aplikasi.
+
+Database lokal digunakan untuk menyimpan dan mengelola informasi produk maupun data keranjang sesuai dengan implementasi program.
+
+Database SQLite dapat diperiksa melalui fitur Device Explorer yang tersedia pada Android Studio.
+
+Lokasi penyimpanan database pada perangkat:
+
+```text
+/data/data/com.example.frozenfood/databases/
+```
+
+## SCREENSHOT STRUKTUR DAN ISI DATABASE
+
+Bagian ini digunakan untuk menampilkan dokumentasi struktur database dan isi tabel yang digunakan dalam aplikasi.
+
+Screenshot yang dapat dilampirkan:
+
+- Struktur database SQLite.
+- Struktur tabel produk.
+- Isi data produk.
+- Data keranjang apabila disimpan menggunakan SQLite.
+
+## SCREENSHOT HASIL IMPLEMENTASI
+
+Bagian ini berisi dokumentasi tampilan aplikasi FrozenFood setelah berhasil dijalankan pada emulator atau perangkat Android.
+
+Screenshot diambil langsung dari aplikasi yang telah dijalankan, kemudian disimpan pada folder `screenshots` di repository GitHub.
+
+Beberapa screenshot hasil implementasi yang dilampirkan:
+
+**Halaman Utama**
+
+Menampilkan tampilan awal aplikasi beserta daftar produk frozen food yang tersedia.
+
+**Halaman Kategori**
+
+Menampilkan pilihan kategori produk yang tersedia pada aplikasi.
+
+**Halaman Detail Produk**
+
+Menampilkan informasi produk yang dipilih, seperti gambar, nama produk, harga, deskripsi, dan stok.
+
+**Halaman Keranjang**
+
+Menampilkan daftar produk yang telah ditambahkan ke keranjang beserta jumlah produk yang dipilih.
+
+**Halaman Profil**
+
+Menampilkan halaman profil dan pilihan menu yang tersedia pada aplikasi.
+
+Susunan file screenshot:
+
+```text
+screenshots/
+├── halaman-utama.png
+├── halaman-kategori.png
+├── halaman-detail-produk.png
+├── halaman-keranjang.png
+└── halaman-profil.png
+```
+
+## FILE APK
+
+File APK merupakan hasil build aplikasi Android yang dapat digunakan untuk melakukan instalasi pada perangkat Android.
+
+Untuk membuat APK melalui Android Studio:
+
+1. Buka project FrozenFood.
+2. Pilih menu Build.
+3. Pilih Build Bundle(s) / APK(s).
+4. Klik Build APK(s).
+5. Tunggu proses build sampai selesai.
+
+Lokasi hasil APK biasanya berada pada:
+
+```text
+app/build/outputs/apk/debug/
+```
+
+## REFERENSI
+
+- Android Developers: https://developer.android.com/
+- Dokumentasi Java: https://docs.oracle.com/en/java/
+- Dokumentasi SQLite: https://www.sqlite.org/docs.html
+- Dokumentasi GitHub: https://docs.github.com/
