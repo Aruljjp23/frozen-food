@@ -36,33 +36,21 @@ Tujuan dari pengembangan aplikasi FrozenFood adalah:
 - Memudahkan pengguna menentukan jumlah produk yang ingin dibeli.
 - Menyediakan fitur keranjang untuk menampung produk pilihan pengguna.
 
+
 ## FITUR APLIKASI
 
-Beberapa fitur yang terdapat pada aplikasi FrozenFood antara lain:
-
-**Halaman Utama**
-
-Menampilkan daftar produk frozen food yang tersedia beserta informasi singkat mengenai produk.
-
-**Pencarian Produk**
-
-Memudahkan pengguna mencari produk berdasarkan nama produk.
-
-**Kategori Produk**
-
-Menampilkan produk berdasarkan kategori yang tersedia.
-
-**Detail Produk**
-
-Menampilkan informasi produk secara lebih lengkap, seperti nama, harga, gambar, deskripsi, dan stok.
-
-**Keranjang Belanja**
-
-Menampilkan produk yang telah ditambahkan pengguna ke keranjang serta jumlah produk yang dipilih.
-
-**Halaman Profil**
-
-Menampilkan halaman profil pengguna dan beberapa pilihan menu yang tersedia pada aplikasi.
+1. **Autentikasi Pengguna (Login & Register):** Menyediakan halaman login dan registrasi untuk pengguna sebelum mengakses fitur aplikasi sesuai hak akses yang tersedia.
+2. **Dashboard Admin:** Menampilkan halaman dashboard khusus admin sebagai halaman utama untuk mengakses pengelolaan data pada aplikasi FrozenFood.
+3. **Manajemen Produk (CRUD):** Mengelola data produk frozen food melalui fitur tambah, lihat, edit, dan hapus produk. Informasi produk meliputi nama, kategori, harga, stok, gambar, dan deskripsi.
+4. **Kategori Produk:** Menampilkan pilihan kategori untuk membantu pengguna melihat produk frozen food berdasarkan kategori yang tersedia.
+5. **Keranjang Belanja:** Menampilkan produk yang dipilih pengguna sebelum melanjutkan ke proses checkout.
+6. **Checkout dan Pembayaran:** Menyediakan halaman checkout untuk melanjutkan proses pembelian produk yang telah dipilih pengguna.
+7. **Manajemen Pesanan dan Pembayaran:** Menyediakan halaman admin untuk melihat serta mengelola data pesanan dan pembayaran yang masuk.
+8. **Pengelolaan Status Pesanan:** Memungkinkan admin mengubah status pesanan sesuai proses pengelolaan pesanan pada aplikasi.
+9. **Manajemen Data Pengguna:** Menyediakan halaman admin untuk melihat dan mengelola data pengguna yang terdaftar.
+10. **Konfirmasi Penghapusan Data:** Menampilkan dialog konfirmasi sebelum menghapus data produk, pengguna, maupun pesanan agar penghapusan tidak dilakukan secara tidak sengaja.
+11. **Halaman Profil Pengguna:** Menampilkan halaman profil dalam kondisi sebelum dan sesudah pengguna login.
+12. **Halaman Pesanan:** Menyediakan halaman untuk menampilkan informasi pesanan pengguna.
 
 ## TEKNOLOGI YANG DIGUNAKAN
 
