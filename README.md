@@ -112,14 +112,13 @@ Folder `screenshots` digunakan untuk menyimpan gambar hasil implementasi aplikas
 
 ## PERSYARATAN MENJALANKAN APLIKASI
 
-Sebelum menjalankan aplikasi, pastikan perangkat komputer sudah memiliki:
-
-- Android Studio.
-- JDK 17.
-- Android SDK sesuai konfigurasi proyek.
-- Gradle sesuai konfigurasi proyek.
-- Emulator Android atau perangkat Android fisik.
-- Git untuk melakukan clone repository.
+- **Android Studio** versi terbaru yang mendukung konfigurasi Android Gradle Plugin pada project.
+- **JDK 17** atau JDK yang kompatibel dengan konfigurasi Gradle project.
+- **Android SDK** sesuai dengan nilai `compileSdk`, `targetSdk`, dan `minSdk` yang ditentukan pada konfigurasi project.
+- **Android Emulator** atau perangkat Android fisik yang memenuhi versi minimum Android pada konfigurasi aplikasi.
+- **Koneksi internet** diperlukan saat melakukan clone repository dan sinkronisasi dependensi Gradle pertama kali.
+- **Git** untuk mengunduh source code dari repository GitHub.
+- **DB Browser for SQLite** (opsional) untuk memeriksa struktur dan isi database SQLite apabila diperlukan.
 
 ## CARA MENJALANKAN APLIKASI
 
