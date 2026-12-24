@@ -186,18 +186,6 @@ Lokasi penyimpanan database pada perangkat:
 /data/data/com.example.frozenfood/databases/
 ```
 
-## SCREENSHOT STRUKTUR DAN ISI DATABASE
-
-Bagian ini digunakan untuk menampilkan dokumentasi struktur database dan isi tabel yang digunakan dalam aplikasi.
-
-Screenshot yang dapat dilampirkan:
-
-- Struktur database SQLite.
-- Struktur tabel produk.
-- Isi data produk.
-- Data keranjang apabila disimpan menggunakan SQLite.
-
-
 ## Screenshot Hasil Implementasi
 
 Seluruh screenshot diambil dari aplikasi FrozenFood yang dijalankan pada Android Emulator dan disimpan di folder [`screenshots/`](https://github.com/Aruljjp23/frozen-food/tree/main/screenshots).
