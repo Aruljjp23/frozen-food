@@ -14,28 +14,32 @@
 
 ## DESKRIPSI PROYEK
 
-FrozenFood merupakan aplikasi mobile berbasis Android yang dikembangkan untuk membantu pengguna melihat informasi produk frozen food dengan lebih mudah. Aplikasi ini menyediakan beberapa pilihan produk seperti nugget ayam, sosis sapi, kentang goreng, dan dimsum ayam.
+FrozenFood merupakan aplikasi mobile berbasis Android yang dikembangkan untuk membantu pengguna dalam melihat dan melakukan pemesanan produk frozen food. Aplikasi ini menyediakan berbagai pilihan produk seperti nugget ayam, sosis sapi, kentang goreng, dan dimsum ayam.
 
-Pengguna dapat melihat daftar produk, mencari produk, melihat kategori, membuka detail produk, menentukan jumlah pembelian, serta menambahkan produk ke dalam keranjang. Aplikasi dikembangkan menggunakan Android Studio dengan bahasa pemrograman Java dan XML.
+Aplikasi ini memiliki fitur untuk melihat daftar produk, mencari produk, memilih kategori, melihat detail produk, menambahkan produk ke keranjang, serta melanjutkan proses checkout. Selain itu, tersedia fitur login dan register serta halaman profil dan pesanan pengguna.
+
+Aplikasi FrozenFood juga menyediakan halaman khusus admin untuk mengelola data produk, data pengguna, pesanan, dan pembayaran. Aplikasi dikembangkan menggunakan Android Studio dengan bahasa pemrograman Java, XML, serta database SQLite sebagai penyimpanan data lokal.
 
 ## LATAR BELAKANG DAN PERMASALAHAN
 
-Produk frozen food menjadi salah satu pilihan makanan yang praktis dan mudah disimpan. Namun, pengguna terkadang masih kesulitan mendapatkan informasi produk secara teratur, terutama mengenai harga, stok dan deskripsi produk.
+Produk frozen food menjadi salah satu pilihan makanan yang praktis karena mudah disimpan dan dapat diolah sesuai kebutuhan. Seiring dengan banyaknya pilihan produk, pengguna membutuhkan informasi yang jelas mengenai nama produk, harga, stok, kategori, dan deskripsi sebelum melakukan pembelian.
 
-Pencatatan produk yang masih dilakukan secara manual juga dapat membuat proses pemilihan dan pencatatan pembelian menjadi kurang praktis.
+Pengelolaan data produk, pengguna, dan pesanan juga membutuhkan proses yang teratur agar informasi dapat dilihat dan diperbarui dengan lebih mudah. Tanpa adanya sistem pengelolaan yang terpusat dalam aplikasi, proses pencatatan dan pemantauan pesanan dapat menjadi kurang praktis.
 
-Berdasarkan permasalahan tersebut, dikembangkan aplikasi FrozenFood sebagai media untuk menampilkan informasi produk dan membantu pengguna dalam memilih serta memasukkan produk ke keranjang belanja melalui perangkat Android.
+Berdasarkan permasalahan tersebut, dikembangkan aplikasi FrozenFood berbasis Android yang menyediakan katalog produk, keranjang belanja, checkout, serta fitur pengelolaan data bagi admin. Dengan adanya aplikasi ini, pengguna dapat melihat dan memesan produk, sedangkan admin dapat mengelola informasi produk, pengguna, pesanan, dan pembayaran melalui aplikasi.
 
 ## TUJUAN PENGEMBANGAN
 
 Tujuan dari pengembangan aplikasi FrozenFood adalah:
 
-- Membuat aplikasi mobile untuk menampilkan katalog produk frozen food.
-- Memudahkan pengguna mencari dan melihat informasi produk.
-- Menampilkan detail produk berupa nama, harga, deskripsi, dan stok.
-- Memudahkan pengguna menentukan jumlah produk yang ingin dibeli.
-- Menyediakan fitur keranjang untuk menampung produk pilihan pengguna.
-
+- Mengembangkan aplikasi mobile berbasis Android untuk pemesanan produk frozen food.
+- Memudahkan pengguna melihat, mencari, dan memilih produk berdasarkan kategori.
+- Menyediakan informasi detail produk berupa nama, harga, stok, gambar, dan deskripsi.
+- Memudahkan pengguna melakukan pemesanan melalui fitur keranjang dan checkout.
+- Menyediakan fitur login dan register untuk membedakan akses pengguna dan admin.
+- Memudahkan admin dalam mengelola data produk dan data pengguna.
+- Membantu admin melihat serta mengelola pesanan dan pembayaran.
+- Menyediakan fitur perubahan status pesanan agar proses pemesanan dapat dipantau.
 
 ## FITUR APLIKASI
 
