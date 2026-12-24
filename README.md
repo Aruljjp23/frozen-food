@@ -54,25 +54,23 @@ Tujuan dari pengembangan aplikasi FrozenFood adalah:
 
 ## TEKNOLOGI YANG DIGUNAKAN
 
-**Mobile Development**
+### Mobile
+- **Bahasa Pemrograman:** Java.
+- **Framework:** Android SDK (Native Android).
+- **Layout Antarmuka:** XML.
+- **IDE:** Android Studio.
+- **Build System:** Gradle (Kotlin DSL).
+- **Version Control:** Git dan GitHub.
 
-- Android Studio
-- Java
-- XML
-- Android SDK
+### Backend
+- **Bahasa Pemrograman:** Tidak menggunakan backend terpisah.
+- **Framework:** Tidak menggunakan framework backend.
+- **API:** Tidak menggunakan REST API eksternal. Proses pengelolaan data dilakukan langsung melalui aplikasi Android.
 
-**Database**
-
-- SQLite sebagai penyimpanan data lokal.
-
-**Tools Pendukung**
-
-- Gradle sebagai sistem build.
-- Git dan GitHub untuk pengelolaan source code.
-
-**Backend**
-
-Aplikasi FrozenFood dikembangkan tanpa menggunakan backend atau REST API eksternal. Pengelolaan data dilakukan secara lokal pada perangkat Android.
+### Database
+- **DBMS:** SQLite.
+- **Jenis Penyimpanan:** Database lokal pada perangkat Android.
+- **Pengelolaan Database:** SQLite digunakan untuk menyimpan dan mengelola data yang dibutuhkan aplikasi FrozenFood.
 
 ## ARSITEKTUR APLIKASI
 
