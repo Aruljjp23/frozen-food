@@ -60,12 +60,12 @@ Tujuan dari pengembangan aplikasi FrozenFood adalah:
 - **Layout Antarmuka:** XML.
 - **IDE:** Android Studio.
 - **Build System:** Gradle (Kotlin DSL).
-- **Version Control:** Git dan GitHub.
+- **Version Control:** GitHub.
 
-### Backend
-- **Bahasa Pemrograman:** Tidak menggunakan backend terpisah.
+### Backend 
+- **Bahasa Pemrograman:** Tidak ada backend server terpisah.
 - **Framework:** Tidak menggunakan framework backend.
-- **API:** Tidak menggunakan REST API eksternal. Proses pengelolaan data dilakukan langsung melalui aplikasi Android.
+- **API:** Tidak menggunakan REST API eksternal.
 
 ### Database
 - **DBMS:** SQLite.
