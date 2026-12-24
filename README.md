@@ -20,7 +20,7 @@ Pengguna dapat melihat daftar produk, mencari produk, melihat kategori, membuka 
 
 ## LATAR BELAKANG DAN PERMASALAHAN
 
-Produk frozen food menjadi salah satu pilihan makanan yang praktis dan mudah disimpan. Namun, pengguna terkadang masih kesulitan mendapatkan informasi produk secara teratur, terutama mengenai harga, stok, dan deskripsi produk.
+Produk frozen food menjadi salah satu pilihan makanan yang praktis dan mudah disimpan. Namun, pengguna terkadang masih kesulitan mendapatkan informasi produk secara teratur, terutama mengenai harga, stok dan deskripsi produk.
 
 Pencatatan produk yang masih dilakukan secara manual juga dapat membuat proses pemilihan dan pencatatan pembelian menjadi kurang praktis.
 
