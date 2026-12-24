@@ -228,18 +228,33 @@ Folder database pada repository dapat dilihat melalui tautan berikut:
 
 [Folder Database FrozenFood](https://github.com/Aruljjp23/frozen-food/tree/main/database)
 
+
 ## Screenshot Hasil Implementasi
 
-Seluruh screenshot diambil dari aplikasi FrozenFood yang dijalankan pada Android Emulator dan disimpan di folder [`screenshots/`](https://github.com/Aruljjp23/frozen-food/tree/main/screenshots).
+Seluruh screenshot diambil dari tampilan aplikasi FrozenFood dan disimpan di folder [`screenshot/`](https://github.com/Aruljjp23/frozen-food/tree/main/screenshot).
 
 | **Halaman / Fitur** | **Berkas** |
 |---|---|
-| Halaman Utama — Tampilan Daftar Produk Frozen Food | [`screenshots/halaman-utama.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-utama.png) |
-| Halaman Kategori Produk | [`screenshots/halaman-kategori.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-kategori.png) |
-| Halaman Detail Produk — Informasi Produk yang Dipilih | [`screenshots/halaman-detail-produk.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-detail-produk.png) |
-| Halaman Keranjang — Produk yang Ditambahkan ke Keranjang | [`screenshots/halaman-keranjang.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-keranjang.png) |
-| Halaman Profil Pengguna | [`screenshots/halaman-profil.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-profil.png) |
-
+| Halaman Utama — Tampilan Daftar Produk Frozen Food | [`screenshot/halaman-utama.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-utama.jpeg) |
+| Halaman Kedua — Tampilan Aplikasi | [`screenshot/halaman-kedua.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-kedua.jpeg) |
+| Halaman Kategori Produk | [`screenshot/halaman-kategori.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-kategori.jpeg) |
+| Halaman Keranjang Belanja | [`screenshot/halaman-keranjang.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-keranjang.jpeg) |
+| Halaman Checkout | [`screenshot/halaman-checkout.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-checkout.jpeg) |
+| Halaman Login Pengguna | [`screenshot/halaman-login.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-login.jpeg) |
+| Halaman Register Pengguna | [`screenshot/halaman-register.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-register.jpeg) |
+| Halaman Profil Sebelum Login | [`screenshot/halaman-profil-sebelum-login.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-profil-sebelum-login.jpeg) |
+| Halaman Profil Sesudah Login | [`screenshot/halaman-profil-sesudah-login.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-profil-sesudah-login.jpeg) |
+| Halaman Pesanan Pengguna | [`screenshot/halaman-pesanan.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-pesanan.jpeg) |
+| Dashboard Admin | [`screenshot/halaman-dashboard-admin.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-dashboard-admin.jpeg) |
+| Halaman Kelola Data Produk | [`screenshot/halaman-kelola-produk.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-kelola-produk.jpeg) |
+| Form Tambah Produk | [`screenshot/tambah-produk.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/tambah-produk.jpeg) |
+| Form Edit Produk | [`screenshot/edit-produk.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/edit-produk.jpeg) |
+| Halaman Kelola Data Pengguna | [`screenshot/halaman-kelola-data-user.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-kelola-data-user.jpeg) |
+| Halaman Kelola Pesanan dan Pembayaran | [`screenshot/halaman-kelola-pesanan-dan-pembayaran.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/halaman-kelola-pesanan-dan-pembayaran.jpeg) |
+| Konfirmasi Hapus Produk | [`screenshot/konfirmasi-hapus-produk.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/konfirmasi-hapus-produk.jpeg) |
+| Konfirmasi Hapus Pengguna | [`screenshot/konfirmasi-hapus-user.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/konfirmasi-hapus-user.jpeg) |
+| Konfirmasi Hapus Pesanan | [`screenshot/konfirmasi-hapus-pesanan.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/konfirmasi-hapus-pesanan.jpeg) |
+| Perubahan Status Pesanan | [`screenshot/ubah-status-pesanan.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/ubah-status-pesanan.jpeg) |
 
 ## FILE APK
 
