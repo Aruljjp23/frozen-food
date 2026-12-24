@@ -158,33 +158,87 @@ git clone https://github.com/Aruljjp23/frozen-food.git
 4. Tunggu proses instalasi hingga selesai.
 5. Aplikasi FrozenFood akan terbuka pada perangkat.
 
-## MENJALANKAN PENGUJIAN APLIKASI
 
-Pengujian dilakukan untuk memastikan fitur utama aplikasi dapat berjalan sesuai dengan fungsinya.
+## CARA MENJALANKAN APLIKASI
 
-Beberapa pengujian yang dapat dilakukan:
+1. Clone repository ini:
 
-| No. | Pengujian | Hasil yang Diharapkan |
-|---|---|---|
-| 1 | Membuka halaman utama | Daftar produk berhasil ditampilkan. |
-| 2 | Mencari produk | Produk yang sesuai dengan pencarian ditampilkan. |
-| 3 | Membuka detail produk | Informasi produk ditampilkan dengan benar. |
-| 4 | Menambahkan produk ke keranjang | Produk berhasil masuk ke keranjang. |
-| 5 | Mengubah jumlah produk | Jumlah produk dapat bertambah atau berkurang. |
+   ```bash
+   git clone https://github.com/Aruljjp23/frozen-food.git
+   ```
+
+2. Buka Android Studio, pilih **File > Open**, lalu arahkan ke folder `mobile/FrozenFood`.
+
+3. Tunggu proses *Gradle Sync* sampai selesai.
+
+4. Jalankan Android Emulator atau hubungkan perangkat Android fisik menggunakan USB Debugging.
+
+5. Klik tombol **Run (`▶`)** pada Android Studio, atau jalankan melalui terminal:
+
+   ```bash
+   cd mobile/FrozenFood
+   ```
+
+   **Windows:**
+   ```bash
+   gradlew.bat installDebug
+   ```
+
+   **Linux / macOS:**
+   ```bash
+   ./gradlew installDebug
+   ```
+
+6. Setelah proses instalasi selesai, aplikasi FrozenFood dapat dibuka melalui perangkat Android atau emulator.
+
+### MENJALANKAN PENGUJIAN OTOMATIS
+
+Pengujian otomatis dapat dijalankan melalui terminal Android Studio menggunakan Gradle.
+
+Masuk terlebih dahulu ke direktori project:
+
+```bash
+cd mobile/FrozenFood
+```
+
+Menjalankan unit test:
+
+```bash
+gradlew.bat test
+```
+
+Menjalankan instrumented test menggunakan emulator atau perangkat Android:
+
+```bash
+gradlew.bat connectedDebugAndroidTest
+```
+
+*Catatan: Pengujian otomatis dijalankan apabila source code project sudah memiliki konfigurasi dan file pengujian yang sesuai.*
 
 ## KONFIGURASI DATABASE
 
-Aplikasi FrozenFood menggunakan penyimpanan lokal SQLite untuk mengelola data yang diperlukan oleh aplikasi.
+Aplikasi FrozenFood menggunakan SQLite sebagai penyimpanan data lokal pada perangkat Android. Database digunakan untuk membantu pengelolaan informasi produk dan data yang diperlukan oleh aplikasi.
 
-Database lokal digunakan untuk menyimpan dan mengelola informasi produk maupun data keranjang sesuai dengan implementasi program.
+Penyimpanan database dilakukan secara lokal sehingga aplikasi tidak memerlukan koneksi ke server database eksternal.
 
-Database SQLite dapat diperiksa melalui fitur Device Explorer yang tersedia pada Android Studio.
+Untuk memeriksa database SQLite melalui Android Studio:
 
-Lokasi penyimpanan database pada perangkat:
+1. Jalankan aplikasi FrozenFood pada emulator atau perangkat Android.
+2. Buka menu **View > Tool Windows > Device Explorer**.
+3. Pilih perangkat Android yang sedang menjalankan aplikasi.
+4. Arahkan ke direktori:
 
-```text
-/data/data/com.example.frozenfood/databases/
-```
+   ```text
+   /data/data/com.example.frozenfood/databases/
+   ```
+
+5. Periksa file database yang tersedia pada direktori tersebut.
+
+Untuk memeriksa struktur dan isi database secara terpisah, pengguna dapat menggunakan aplikasi **DB Browser for SQLite** apabila file database sudah berhasil diekspor dari perangkat Android.
+
+Folder database pada repository dapat dilihat melalui tautan berikut:
+
+[Folder Database FrozenFood](https://github.com/Aruljjp23/frozen-food/tree/main/database)
 
 ## Screenshot Hasil Implementasi
 
