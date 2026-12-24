@@ -280,6 +280,7 @@ Lokasi hasil APK versi debug berada di dalam folder project:
 
 ```text
 mobile/FrozenFood/app/build/outputs/apk/debug/
+```
 
 ## REFERENSI
 
