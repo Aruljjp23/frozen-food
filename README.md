@@ -197,44 +197,19 @@ Screenshot yang dapat dilampirkan:
 - Isi data produk.
 - Data keranjang apabila disimpan menggunakan SQLite.
 
-## SCREENSHOT HASIL IMPLEMENTASI
 
-Bagian ini berisi dokumentasi tampilan aplikasi FrozenFood setelah berhasil dijalankan pada emulator atau perangkat Android.
+## Screenshot Hasil Implementasi
 
-Screenshot diambil langsung dari aplikasi yang telah dijalankan, kemudian disimpan pada folder `screenshots` di repository GitHub.
+Seluruh screenshot diambil dari aplikasi FrozenFood yang dijalankan pada Android Emulator dan disimpan di folder [`screenshots/`](https://github.com/Aruljjp23/frozen-food/tree/main/screenshots).
 
-Beberapa screenshot hasil implementasi yang dilampirkan:
+| **Halaman / Fitur** | **Berkas** |
+|---|---|
+| Halaman Utama — Tampilan Daftar Produk Frozen Food | [`screenshots/halaman-utama.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-utama.png) |
+| Halaman Kategori Produk | [`screenshots/halaman-kategori.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-kategori.png) |
+| Halaman Detail Produk — Informasi Produk yang Dipilih | [`screenshots/halaman-detail-produk.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-detail-produk.png) |
+| Halaman Keranjang — Produk yang Ditambahkan ke Keranjang | [`screenshots/halaman-keranjang.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-keranjang.png) |
+| Halaman Profil Pengguna | [`screenshots/halaman-profil.png`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshots/halaman-profil.png) |
 
-**Halaman Utama**
-
-Menampilkan tampilan awal aplikasi beserta daftar produk frozen food yang tersedia.
-
-**Halaman Kategori**
-
-Menampilkan pilihan kategori produk yang tersedia pada aplikasi.
-
-**Halaman Detail Produk**
-
-Menampilkan informasi produk yang dipilih, seperti gambar, nama produk, harga, deskripsi, dan stok.
-
-**Halaman Keranjang**
-
-Menampilkan daftar produk yang telah ditambahkan ke keranjang beserta jumlah produk yang dipilih.
-
-**Halaman Profil**
-
-Menampilkan halaman profil dan pilihan menu yang tersedia pada aplikasi.
-
-Susunan file screenshot:
-
-```text
-screenshots/
-├── halaman-utama.png
-├── halaman-kategori.png
-├── halaman-detail-produk.png
-├── halaman-keranjang.png
-└── halaman-profil.png
-```
 
 ## FILE APK
 
