@@ -1,7 +1,7 @@
 
-# FROZENFOOD — APLIKASI PEMESANAN PRODUK FROZEN FOOD
+# Frozen Food — Aplikasi Pemesanan Produk Frozen Food
 
-## IDENTITAS MAHASISWA
+## Identitas Mahasiswa
 
 - **Nama:** Arul Jeconiah Jaya Pratama
 - **NIM:** 2305101002
@@ -12,7 +12,7 @@
 
 ---
 
-## DESKRIPSI PROYEK
+## Deskripsi Proyek
 
 FrozenFood merupakan aplikasi mobile berbasis Android yang dikembangkan untuk membantu pengguna dalam melihat dan melakukan pemesanan produk frozen food. Aplikasi ini menyediakan berbagai pilihan produk seperti nugget ayam, sosis sapi, kentang goreng, dan dimsum ayam.
 
@@ -20,7 +20,7 @@ Aplikasi ini memiliki fitur untuk melihat daftar produk, mencari produk, memilih
 
 Aplikasi FrozenFood juga menyediakan halaman khusus admin untuk mengelola data produk, data pengguna, pesanan, dan pembayaran. Aplikasi dikembangkan menggunakan Android Studio dengan bahasa pemrograman Java, XML, serta database SQLite sebagai penyimpanan data lokal.
 
-## LATAR BELAKANG DAN PERMASALAHAN
+## Latar Belakang Dan Permasalahan
 
 Produk frozen food menjadi salah satu pilihan makanan yang praktis karena mudah disimpan dan dapat diolah sesuai kebutuhan. Seiring dengan banyaknya pilihan produk, pengguna membutuhkan informasi yang jelas mengenai nama produk, harga, stok, kategori, dan deskripsi sebelum melakukan pembelian.
 
@@ -28,9 +28,7 @@ Pengelolaan data produk, pengguna, dan pesanan juga membutuhkan proses yang tera
 
 Berdasarkan permasalahan tersebut, dikembangkan aplikasi FrozenFood berbasis Android yang menyediakan katalog produk, keranjang belanja, checkout, serta fitur pengelolaan data bagi admin. Dengan adanya aplikasi ini, pengguna dapat melihat dan memesan produk, sedangkan admin dapat mengelola informasi produk, pengguna, pesanan, dan pembayaran melalui aplikasi.
 
-## TUJUAN PENGEMBANGAN
-
-Tujuan dari pengembangan aplikasi FrozenFood adalah:
+## Tujuan Pengembangan
 
 - Mengembangkan aplikasi mobile berbasis Android untuk pemesanan produk frozen food.
 - Memudahkan pengguna melihat, mencari, dan memilih produk berdasarkan kategori.
@@ -41,7 +39,7 @@ Tujuan dari pengembangan aplikasi FrozenFood adalah:
 - Membantu admin melihat serta mengelola pesanan dan pembayaran.
 - Menyediakan fitur perubahan status pesanan agar proses pemesanan dapat dipantau.
 
-## FITUR APLIKASI
+## Fitur Aplikasi
 
 1. **Autentikasi Pengguna (Login & Register):** Menyediakan halaman login dan registrasi untuk pengguna sebelum mengakses fitur aplikasi sesuai hak akses yang tersedia.
 2. **Dashboard Admin:** Menampilkan halaman dashboard khusus admin sebagai halaman utama untuk mengakses pengelolaan data pada aplikasi FrozenFood.
@@ -56,7 +54,7 @@ Tujuan dari pengembangan aplikasi FrozenFood adalah:
 11. **Halaman Profil Pengguna:** Menampilkan halaman profil dalam kondisi sebelum dan sesudah pengguna login.
 12. **Halaman Pesanan:** Menyediakan halaman untuk menampilkan informasi pesanan pengguna.
 
-## TEKNOLOGI YANG DIGUNAKAN
+## Teknologi Yang Digunakan
 
 ### Mobile
 - **Bahasa Pemrograman:** Java.
@@ -76,7 +74,7 @@ Tujuan dari pengembangan aplikasi FrozenFood adalah:
 - **Jenis Penyimpanan:** Database lokal pada perangkat Android.
 - **Pengelolaan Database:** SQLite digunakan untuk menyimpan dan mengelola data yang dibutuhkan aplikasi FrozenFood.
 
-## ARSITEKTUR APLIKASI
+## Arsitektur Aplikasi
 
 Aplikasi FrozenFood menggunakan pendekatan pengembangan aplikasi Android berbasis Java dan XML. Pengelolaan data dilakukan secara lokal menggunakan database SQLite tanpa menggunakan backend server atau REST API eksternal.
 
@@ -89,7 +87,7 @@ Arsitektur aplikasi terdiri dari beberapa bagian:
 Dengan pendekatan tersebut, aplikasi FrozenFood dapat mengelola data secara langsung melalui perangkat Android tanpa memerlukan server eksternal.
 
 
-## STRUKTUR REPOSITORY
+## Struktur Repository
 
 ```text
 frozen-food/
@@ -143,7 +141,7 @@ frozen-food/
 └── README.md
 ```
 
-## PERSYARATAN MENJALANKAN APLIKASI
+## Persyaratan Menjalankan Aplikasi
 
 - **Android Studio** versi terbaru yang mendukung konfigurasi Android Gradle Plugin pada project.
 - **JDK 17** atau JDK yang kompatibel dengan konfigurasi Gradle project.
@@ -153,7 +151,7 @@ frozen-food/
 - **Git** untuk mengunduh source code dari repository GitHub.
 - **DB Browser for SQLite** (opsional) untuk memeriksa struktur dan isi database SQLite apabila diperlukan.
 
-## CARA MENJALANKAN APLIKASI
+## Cara Menjalankan Aplikasi
 
 1. Clone repository ini:
 
@@ -185,7 +183,7 @@ frozen-food/
 
 6. Setelah proses instalasi selesai, aplikasi FrozenFood dapat dibuka melalui perangkat Android atau emulator.
 
-### MENJALANKAN PENGUJIAN OTOMATIS
+### Menjalankan Pengujian Otomatis
 
 Pengujian otomatis dapat dijalankan melalui terminal Android Studio menggunakan Gradle.
 
@@ -207,9 +205,7 @@ Menjalankan instrumented test menggunakan emulator atau perangkat Android:
 gradlew.bat connectedDebugAndroidTest
 ```
 
-*Catatan: Pengujian otomatis dijalankan apabila source code project sudah memiliki konfigurasi dan file pengujian yang sesuai.*
-
-## KONFIGURASI DATABASE
+## Konfigurasi Database
 
 Aplikasi FrozenFood menggunakan SQLite sebagai penyimpanan data lokal pada perangkat Android. Database digunakan untuk membantu pengelolaan informasi produk dan data yang diperlukan oleh aplikasi.
 
@@ -262,7 +258,7 @@ Seluruh screenshot diambil dari tampilan aplikasi FrozenFood dan disimpan di fol
 | Konfirmasi Hapus Pesanan | [`screenshot/konfirmasi-hapus-pesanan.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/konfirmasi-hapus-pesanan.jpeg) |
 | Perubahan Status Pesanan | [`screenshot/ubah-status-pesanan.jpeg`](https://github.com/Aruljjp23/frozen-food/blob/main/screenshot/ubah-status-pesanan.jpeg) |
 
-## FILE APK
+## File APK
 
 File APK merupakan hasil build dari aplikasi FrozenFood yang dapat digunakan untuk menginstal aplikasi pada perangkat Android.
 
@@ -282,9 +278,12 @@ Lokasi hasil APK versi debug berada di dalam folder project:
 mobile/FrozenFood/app/build/outputs/apk/debug/
 ```
 
-## REFERENSI
+## Referensi
 
-- Android Developers: https://developer.android.com/
-- Dokumentasi Java: https://docs.oracle.com/en/java/
-- Dokumentasi SQLite: https://www.sqlite.org/docs.html
-- Dokumentasi GitHub: https://docs.github.com/
+- **Repository GitHub FrozenFood:** https://github.com/Aruljjp23/frozen-food
+- **Android Developers:** https://developer.android.com/
+- **Dokumentasi Java:** https://docs.oracle.com/en/java/
+- **Dokumentasi XML:** https://www.w3.org/XML/
+- **Dokumentasi SQLite:** https://www.sqlite.org/docs.html
+- **Dokumentasi Gradle:** https://docs.gradle.org/current/userguide/userguide.html
+- **Dokumentasi GitHub:** https://docs.github.com/
