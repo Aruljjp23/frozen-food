@@ -155,32 +155,6 @@ frozen-food/
 
 ## CARA MENJALANKAN APLIKASI
 
-Ikuti langkah-langkah berikut untuk menjalankan aplikasi FrozenFood di perangkat lokal.
-
-**Clone Repository**
-
-```bash
-git clone https://github.com/Aruljjp23/frozen-food.git
-```
-
-**Membuka Project**
-
-1. Buka Android Studio.
-2. Pilih menu Open.
-3. Pilih folder project FrozenFood yang berada di dalam folder `mobile/FrozenFood`.
-4. Tunggu proses Gradle Sync sampai selesai.
-
-**Menjalankan Aplikasi**
-
-1. Hubungkan perangkat Android atau jalankan emulator.
-2. Pilih perangkat yang akan digunakan.
-3. Klik tombol Run pada Android Studio.
-4. Tunggu proses instalasi hingga selesai.
-5. Aplikasi FrozenFood akan terbuka pada perangkat.
-
-
-## CARA MENJALANKAN APLIKASI
-
 1. Clone repository ini:
 
    ```bash
