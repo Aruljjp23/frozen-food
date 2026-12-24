@@ -74,15 +74,15 @@ Tujuan dari pengembangan aplikasi FrozenFood adalah:
 
 ## ARSITEKTUR APLIKASI
 
-Aplikasi FrozenFood menggunakan pendekatan pengembangan Android berbasis Java dan XML.
+Aplikasi FrozenFood menggunakan pendekatan pengembangan aplikasi Android berbasis Java dan XML. Pengelolaan data dilakukan secara lokal menggunakan database SQLite tanpa menggunakan backend server atau REST API eksternal.
 
 Arsitektur aplikasi terdiri dari beberapa bagian:
 
-- **Presentation Layer:** Menampilkan antarmuka aplikasi menggunakan XML.
-- **Activity Layer:** Mengatur proses dan interaksi pengguna menggunakan Java.
-- **Data Layer:** Mengelola penyimpanan serta pengambilan data produk dan keranjang menggunakan penyimpanan lokal.
+- **Presentation Layer:** Menampilkan antarmuka aplikasi menggunakan XML, seperti halaman utama, kategori produk, keranjang, login, dan halaman admin.
+- **Activity Layer:** Mengatur proses aplikasi dan interaksi pengguna menggunakan Java, termasuk navigasi halaman serta pengelolaan fitur aplikasi.
+- **Data Layer:** Mengelola proses penyimpanan, pengambilan, perubahan, dan penghapusan data aplikasi menggunakan database SQLite.
 
-Dengan pendekatan tersebut, aplikasi dapat berjalan pada perangkat Android tanpa memerlukan server eksternal.
+Dengan pendekatan tersebut, aplikasi FrozenFood dapat mengelola data secara langsung melalui perangkat Android tanpa memerlukan server eksternal.
 
 
 ## STRUKTUR REPOSITORY
