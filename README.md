@@ -86,29 +86,60 @@ Arsitektur aplikasi terdiri dari beberapa bagian:
 
 Dengan pendekatan tersebut, aplikasi dapat berjalan pada perangkat Android tanpa memerlukan server eksternal.
 
+
 ## STRUKTUR REPOSITORY
-
-Repository GitHub FrozenFood memiliki folder utama `database` dan `mobile/FrozenFood`, serta file `README.md`.
-
-Struktur repository secara umum:
 
 ```text
 frozen-food/
-├── database/
 ├── mobile/
-│   └── FrozenFood/
+│   └── FrozenFood/                         # Source code aplikasi Android Studio (Java + XML)
 │       ├── app/
 │       │   └── src/
 │       │       └── main/
 │       │           ├── java/
 │       │           │   └── com/example/frozenfood/
+│       │           │       ├── MainActivity.java
+│       │           │       ├── Kategori.java
+│       │           │       ├── DetailProduk.java
+│       │           │       ├── Keranjang.java
+│       │           │       ├── Profil.java
+│       │           │       ├── database/  # Pengelolaan database lokal
+│       │           │       └── model/     # Model data aplikasi
 │       │           └── res/
-│       └── build.gradle.kts
-├── screenshots/
+│       │               ├── drawable/      # Gambar dan ikon aplikasi
+│       │               ├── layout/        # Layout antarmuka XML
+│       │               ├── values/        # Warna, string, dan tema
+│       │               └── mipmap/        # Ikon aplikasi
+│       ├── gradle/
+│       │   └── wrapper/
+│       ├── build.gradle.kts
+│       ├── settings.gradle.kts
+│       └── gradlew.bat
+├── database/                               # Folder pendukung database aplikasi
+├── screenshot/                             # Dokumentasi hasil implementasi aplikasi
+│   ├── edit-produk.jpeg
+│   ├── halaman-checkout.jpeg
+│   ├── halaman-dashboard-admin.jpeg
+│   ├── halaman-kategori.jpeg
+│   ├── halaman-kedua.jpeg
+│   ├── halaman-kelola-data-user.jpeg
+│   ├── halaman-kelola-pesanan-dan-pembayaran.jpeg
+│   ├── halaman-kelola-produk.jpeg
+│   ├── halaman-keranjang.jpeg
+│   ├── halaman-login.jpeg
+│   ├── halaman-pesanan.jpeg
+│   ├── halaman-profil-sebelum-login.jpeg
+│   ├── halaman-profil-sesudah-login.jpeg
+│   ├── halaman-register.jpeg
+│   ├── halaman-utama.jpeg
+│   ├── konfirmasi-hapus-pesanan.jpeg
+│   ├── konfirmasi-hapus-produk.jpeg
+│   ├── konfirmasi-hapus-user.jpeg
+│   ├── tambah-produk.jpeg
+│   └── ubah-status-pesanan.jpeg
+├── .gitignore
 └── README.md
 ```
-
-Folder `screenshots` digunakan untuk menyimpan gambar hasil implementasi aplikasi. Struktur di dalam folder project Android mengikuti susunan file yang ada pada Android Studio.
 
 ## PERSYARATAN MENJALANKAN APLIKASI
 
