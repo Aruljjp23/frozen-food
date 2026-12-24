@@ -80,9 +80,9 @@ Aplikasi FrozenFood menggunakan pendekatan pengembangan aplikasi Android berbasi
 
 Arsitektur aplikasi terdiri dari beberapa bagian:
 
-- **Presentation Layer:** Menampilkan antarmuka aplikasi menggunakan XML, seperti halaman utama, kategori produk, keranjang, login, dan halaman admin.
+- **Presentation Layer:** Menampilkan antarmuka aplikasi menggunakan XML, seperti halaman utama, kategori produk, keranjang, login dan halaman admin.
 - **Activity Layer:** Mengatur proses aplikasi dan interaksi pengguna menggunakan Java, termasuk navigasi halaman serta pengelolaan fitur aplikasi.
-- **Data Layer:** Mengelola proses penyimpanan, pengambilan, perubahan, dan penghapusan data aplikasi menggunakan database SQLite.
+- **Data Layer:** Mengelola proses penyimpanan, pengambilan, perubahan dan penghapusan data aplikasi menggunakan database SQLite.
 
 Dengan pendekatan tersebut, aplikasi FrozenFood dapat mengelola data secara langsung melalui perangkat Android tanpa memerlukan server eksternal.
 
