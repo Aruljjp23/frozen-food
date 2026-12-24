@@ -264,21 +264,22 @@ Seluruh screenshot diambil dari tampilan aplikasi FrozenFood dan disimpan di fol
 
 ## FILE APK
 
-File APK merupakan hasil build aplikasi Android yang dapat digunakan untuk melakukan instalasi pada perangkat Android.
+File APK merupakan hasil build dari aplikasi FrozenFood yang dapat digunakan untuk menginstal aplikasi pada perangkat Android.
 
-Untuk membuat APK melalui Android Studio:
+Untuk membuat file APK melalui Android Studio, ikuti langkah-langkah berikut:
 
-1. Buka project FrozenFood.
-2. Pilih menu Build.
-3. Pilih Build Bundle(s) / APK(s).
-4. Klik Build APK(s).
-5. Tunggu proses build sampai selesai.
+1. Buka project FrozenFood yang berada di folder `mobile/FrozenFood`.
+2. Tunggu sampai proses Gradle Sync selesai.
+3. Pilih menu **Build** pada Android Studio.
+4. Pilih **Build Bundle(s) / APK(s)**.
+5. Klik **Build APK(s)**.
+6. Tunggu proses build sampai selesai.
+7. Setelah berhasil, klik notifikasi **Locate** untuk membuka lokasi file APK.
 
-Lokasi hasil APK biasanya berada pada:
+Lokasi hasil APK versi debug berada di dalam folder project:
 
 ```text
-app/build/outputs/apk/debug/
-```
+mobile/FrozenFood/app/build/outputs/apk/debug/
 
 ## REFERENSI
 
