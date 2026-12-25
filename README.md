@@ -234,8 +234,8 @@ Folder database pada repository dapat dilihat melalui tautan berikut:
 
 | **Dokumentasi Database** | **Berkas** |
 | ------------------------ | ---------- |
-| Struktur 4 tabel (`PRAGMA table_info`), meliputi `tbl_user`, `tbl_produk`, `tbl_keranjang`, dan `tbl_pesanan`. | [`database/screenshots/struktur-tabel.png`](https://github.com/Aruljjp23/frozen-food/blob/main/database/screenshots/struktur-tabel.png) |
-| Isi data tabel `tbl_user`, `tbl_produk`, `tbl_keranjang`, dan `tbl_pesanan`. | [`database/screenshots/isi-tabel.png`](https://github.com/Aruljjp23/frozen-food/blob/main/database/screenshots/isi-tabel.png) |
+| Struktur 4 tabel (`PRAGMA table_info`), meliputi `tbl_user`, `tbl_produk`, `tbl_keranjang`, dan `tbl_pesanan`. | [`database/screenshot/struktur-tabel.png`](https://github.com/Aruljjp23/frozen-food/blob/main/database/screenshot/struktur-tabel.png) |
+| Isi data tabel `tbl_user`, `tbl_produk`, `tbl_keranjang`, dan `tbl_pesanan`. | [`database/screenshot/isi-tabel.png`](https://github.com/Aruljjp23/frozen-food/blob/main/database/screenshot/isi-tabel.png) |
 
 ## Screenshot Hasil Implementasi
 
