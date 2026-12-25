@@ -230,6 +230,12 @@ Folder database pada repository dapat dilihat melalui tautan berikut:
 
 [Folder Database FrozenFood](https://github.com/Aruljjp23/frozen-food/tree/main/database)
 
+### Screenshot Struktur & Isi Database
+
+| **Dokumentasi Database** | **Berkas** |
+| ------------------------ | ---------- |
+| Struktur 4 tabel (`PRAGMA table_info`), meliputi `tbl_user`, `tbl_produk`, `tbl_keranjang`, dan `tbl_pesanan`. | [`database/screenshots/struktur-tabel.png`](https://github.com/Aruljjp23/frozen-food/blob/main/database/screenshots/struktur-tabel.png) |
+| Isi data tabel `tbl_user`, `tbl_produk`, `tbl_keranjang`, dan `tbl_pesanan`. | [`database/screenshots/isi-tabel.png`](https://github.com/Aruljjp23/frozen-food/blob/main/database/screenshots/isi-tabel.png) |
 
 ## Screenshot Hasil Implementasi
 
